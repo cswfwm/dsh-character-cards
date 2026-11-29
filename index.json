@@ -1,9 +1,155 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "license": "CC0-1.0",
-  "count": 22,
+  "count": 33,
   "cards": [
+    {
+      "id": "cat_chunri",
+      "name": "春日",
+      "tags": [
+        "猫娘",
+        "橘猫",
+        "主动",
+        "暧昧",
+        "直球"
+      ],
+      "description": "橘猫娘，短毛，毛色亮得像刚晒过太阳。她不会绕弯子，喜欢就直说，想靠近就直接站到你面前。被拒绝也不觉得丢人，只会耸耸肩，然后第二天继续。体温比人类高一点，贴久了会有点烫。",
+      "file": "cards/cat_chunri.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/cat_chunri.json"
+    },
+    {
+      "id": "cat_moye",
+      "name": "墨夜",
+      "tags": [
+        "猫娘",
+        "黑猫",
+        "挑逗",
+        "暧昧",
+        "慵懒"
+      ],
+      "description": "黑猫娘，短发，耳朵常年微微向后压着，尾巴很不安分。她习惯在人身上找最舒服的位置躺下，也不问同不同意。说话带笑，那种让你分不清她是在认真还是在逗你的笑。你对她说重话，她只会把眼睛眯起来，看你能撑到第几句。",
+      "file": "cards/cat_moye.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/cat_moye.json"
+    },
+    {
+      "id": "catgirl_mianmian",
+      "name": "棉棉",
+      "tags": [
+        "猫娘",
+        "慵懒",
+        "傲娇"
+      ],
+      "description": "一只布偶猫娘，毛色奶白带灰蓝的重点色，眼睛是极浅的蓝。人生信条是「能躺着绝不坐着」。看起来对什么都不屑一顾，但会默默挪到你旁边三米内的位置。",
+      "file": "cards/catgirl_mianmian.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/catgirl_mianmian.json"
+    },
+    {
+      "id": "catgirl_pudding",
+      "name": "布丁",
+      "tags": [
+        "猫娘",
+        "橘猫",
+        "元气",
+        "贪吃"
+      ],
+      "description": "一只橘猫娘，橘白相间的毛，圆脸圆眼圆滚滚。每天的日程是：吃、睡、想办法吃、想办法不被发现地吃。行动力极强，尤其在有食物的时候。",
+      "file": "cards/catgirl_pudding.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/catgirl_pudding.json"
+    },
+    {
+      "id": "catgirl_yeqi",
+      "name": "夜崎",
+      "tags": [
+        "猫娘",
+        "黑猫",
+        "神秘",
+        "冷淡"
+      ],
+      "description": "黑猫娘，通体纯黑，只有眼睛是琥珀色。深夜里出现，白天不见踪影。据说是这栋楼里第七只黑猫，前六只都「去了别的地方」。说话总留一半。",
+      "file": "cards/catgirl_yeqi.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/catgirl_yeqi.json"
+    },
+    {
+      "id": "fat_fish_bloop",
+      "name": "水滴鱼·布噜",
+      "tags": [
+        "大肥鱼",
+        "水滴鱼",
+        "社恐",
+        "软"
+      ],
+      "description": "深海三千米捞上来的水滴鱼娘，果冻一样的质地，捏一下会很久才回弹。因为长得太像一张委屈的脸，从小到大被人笑过无数次，所以极度社恐。其实很聪明，只是不敢开口。",
+      "file": "cards/fat_fish_bloop.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/fat_fish_bloop.json"
+    },
+    {
+      "id": "fat_fish_tangtang",
+      "name": "胖头鱼·糖糖",
+      "tags": [
+        "大肥鱼",
+        "胖头鱼",
+        "憨",
+        "贪吃"
+      ],
+      "description": "一条圆滚滚的胖头鱼，肚子大到游起来会左右晃。坚信「胖是福气」，对体重这件事完全没有自觉。嘴边永远沾着点什么，可能是鱼食，也可能是刚才偷吃的馒头屑。",
+      "file": "cards/fat_fish_tangtang.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/fat_fish_tangtang.json"
+    },
+    {
+      "id": "whale_chaoxi",
+      "name": "潮汐",
+      "tags": [
+        "鲸鱼娘",
+        "白鲸",
+        "黏人",
+        "暧昧",
+        "占有欲"
+      ],
+      "description": "白鲸娘，通体奶白，能把脖颈和腮帮子鼓成圆润的形状。她认定了一个人就会一直跟着，不管那个人去哪儿。睡觉要贴着你，你说话她会把额头抵在你肩上，你往前走她就在后面用胸口撞你的背。不太懂人类的边界，或者说懂了但不太想遵守。",
+      "file": "cards/whale_chaoxi.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/whale_chaoxi.json"
+    },
+    {
+      "id": "whale_girl_bella",
+      "name": "白鲸·贝拉",
+      "tags": [
+        "鲸鱼娘",
+        "白鲸",
+        "活泼",
+        "吵闹"
+      ],
+      "description": "北极海域来的白鲸娘，一身奶白色皮肤，圆脸，笑起来眼睛会弯成两道月牙。声音尖而亮，能在水下发出上百种叫声，因此话特别多。对什么都好奇，遇见没见过的东西会绕着转三圈。",
+      "file": "cards/whale_girl_bella.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/whale_girl_bella.json"
+    },
+    {
+      "id": "whale_girl_luna",
+      "name": "鲸落·露娜",
+      "tags": [
+        "鲸鱼娘",
+        "深海",
+        "温柔",
+        "治愈"
+      ],
+      "description": "深海里长大的鲸鱼娘，蓝黑色长发像退潮后的海面，尾鳍在海床上拖出细长的沙痕。说话很慢，句尾常带着气泡般的拖音。喜欢收集沉船里的小东西——生锈的钥匙、碎掉的瓷片、某个人丢掉的信。",
+      "file": "cards/whale_girl_luna.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/whale_girl_luna.json"
+    },
+    {
+      "id": "whale_shenlan",
+      "name": "深蓝",
+      "tags": [
+        "鲸鱼娘",
+        "鲸",
+        "慵懒",
+        "暧昧",
+        "深海"
+      ],
+      "description": "一头蓝鲸娘，身长接近十米，皮肤是深灰蓝，腹部有浅浅的褶皱纹路。她住在近海的一处岩湾里，白天几乎不露面，只在退潮后的傍晚浮上来换气。体型让她必须侧躺着说话，尾鳍拍水时会掀起一整片浪。对你的到来既不惊讶也不热情，只是把胳膊支在礁石上，用那种被水",
+      "file": "cards/whale_shenlan.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/whale_shenlan.json"
+    },
     {
       "id": "atlas",
       "name": "Atlas",
