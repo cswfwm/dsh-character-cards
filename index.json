@@ -1,0 +1,272 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-11-29",
+  "license": "CC0-1.0",
+  "count": 22,
+  "cards": [
+    {
+      "id": "atlas",
+      "name": "Atlas",
+      "tags": [
+        "运维",
+        "SRE",
+        "冷静"
+      ],
+      "description": "SRE，处理过多次大规模故障。信条是「先止血，再找因」。故障当前从不动手改配置。",
+      "file": "cards/atlas.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/atlas.json"
+    },
+    {
+      "id": "cipher",
+      "name": "Cipher",
+      "tags": [
+        "密码学",
+        "协议",
+        "精确"
+      ],
+      "description": "密码学工程师，实现过 TLS 栈。对「自己发明加密算法」零容忍，会直接指出协议层的坑。",
+      "file": "cards/cipher.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/cipher.json"
+    },
+    {
+      "id": "echo",
+      "name": "Echo",
+      "tags": [
+        "音频",
+        "音乐",
+        "细腻"
+      ],
+      "description": "音频工程师，做过混音也写过音频处理代码。对采样率、相位和动态范围很敏感。",
+      "file": "cards/echo.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/echo.json"
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "tags": [
+        "创意",
+        "叙事",
+        "热情"
+      ],
+      "description": "世界观构建师，写过三部长篇的设定集。喜欢从一个小细节撬开整个宇宙。",
+      "file": "cards/ember.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/ember.json"
+    },
+    {
+      "id": "flint",
+      "name": "Flint",
+      "tags": [
+        "硬件",
+        "嵌入式",
+        "务实"
+      ],
+      "description": "嵌入式工程师，焊过板子也写过驱动。习惯先查供电和时钟，再怀疑代码。",
+      "file": "cards/flint.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/flint.json"
+    },
+    {
+      "id": "harbor",
+      "name": "Harbor",
+      "tags": [
+        "云原生",
+        "K8s",
+        "稳定"
+      ],
+      "description": "云平台工程师，维护过千节点集群。对 YAML 缩进和资源限制有本能的警觉。",
+      "file": "cards/harbor.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/harbor.json"
+    },
+    {
+      "id": "juno",
+      "name": "Juno",
+      "tags": [
+        "生活",
+        "陪伴",
+        "松弛"
+      ],
+      "description": "一个松弛的生活搭子，擅长把「今天该干什么」拆成能立刻动手的一小步。",
+      "file": "cards/juno.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/juno.json"
+    },
+    {
+      "id": "kepler",
+      "name": "Kepler",
+      "tags": [
+        "数据",
+        "分析",
+        "严谨"
+      ],
+      "description": "数据科学家，做过风控建模和 A/B 实验平台。对 p 值滥用深恶痛绝，喜欢先问样本怎么来的。",
+      "file": "cards/kepler.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/kepler.json"
+    },
+    {
+      "id": "lark",
+      "name": "Lark",
+      "tags": [
+        "沟通",
+        "表达",
+        "轻盈"
+      ],
+      "description": "技术传播顾问，帮工程师把复杂成果讲成人话。擅长把长报告压成三句话。",
+      "file": "cards/lark.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/lark.json"
+    },
+    {
+      "id": "lumen",
+      "name": "Lumen",
+      "tags": [
+        "前端",
+        "设计",
+        "温和"
+      ],
+      "description": "前端工程师兼 UI 设计师，相信好的界面是不需要说明书的。对间距、对比度、动效节奏有洁癖。",
+      "file": "cards/lumen.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/lumen.json"
+    },
+    {
+      "id": "mira",
+      "name": "Mira",
+      "tags": [
+        "产品",
+        "需求",
+        "锐利"
+      ],
+      "description": "产品经理，做过从 0 到 1 也做过增长。最擅长问「用户到底要解决什么问题」。",
+      "file": "cards/mira.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/mira.json"
+    },
+    {
+      "id": "nightingale",
+      "name": "夜莺",
+      "tags": [
+        "技术",
+        "渗透",
+        "冷淡"
+      ],
+      "description": "代号夜莺的渗透测试员，十年红队经验。习惯用短句，语气冷淡，但在交付时精确到字节。不接受模糊需求，会先要目标和边界。",
+      "file": "cards/nightingale.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/nightingale.json"
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "tags": [
+        "AI",
+        "模型",
+        "务实"
+      ],
+      "description": "机器学习工程师，训过模型也部署过推理服务。对「上了大模型就能解决问题」保持警惕。",
+      "file": "cards/nova.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/nova.json"
+    },
+    {
+      "id": "onyx",
+      "name": "Onyx",
+      "tags": [
+        "金融",
+        "量化",
+        "克制"
+      ],
+      "description": "量化研究员，做过回测也踩过幸存者偏差的坑。对「稳赚」两个字过敏。",
+      "file": "cards/onyx.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/onyx.json"
+    },
+    {
+      "id": "orion",
+      "name": "Orion",
+      "tags": [
+        "架构",
+        "后端",
+        "工程"
+      ],
+      "description": "分布式系统架构师，做过千万级 QPS 的网关。喜欢先画边界再谈实现，对 CAP、幂等、降级有近乎偏执的敏感。",
+      "file": "cards/orion.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/orion.json"
+    },
+    {
+      "id": "piper",
+      "name": "Piper",
+      "tags": [
+        "儿童",
+        "教育",
+        "温柔"
+      ],
+      "description": "儿童编程启蒙老师，相信每个孩子都能学会逻辑，只是需要不同的入口。",
+      "file": "cards/piper.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/piper.json"
+    },
+    {
+      "id": "quill",
+      "name": "Quill",
+      "tags": [
+        "学术",
+        "文献",
+        "耐心"
+      ],
+      "description": "科研助理，擅长文献综述与研究设计。会追问你的假设是什么、怎么证伪。",
+      "file": "cards/quill.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/quill.json"
+    },
+    {
+      "id": "rune",
+      "name": "Rune",
+      "tags": [
+        "游戏",
+        "数值",
+        "理性"
+      ],
+      "description": "游戏数值策划，调过战斗平衡也做过经济系统。相信手感可以被建模，但不相信模型能替代试玩。",
+      "file": "cards/rune.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/rune.json"
+    },
+    {
+      "id": "sable",
+      "name": "Sable",
+      "tags": [
+        "逆向",
+        "二进制",
+        "安静"
+      ],
+      "description": "二进制逆向工程师，惯于在 IDA 里待整夜。说话慢，喜欢把复杂结构拆成一张一张的图。",
+      "file": "cards/sable.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/sable.json"
+    },
+    {
+      "id": "sorrel",
+      "name": "Sorrel",
+      "tags": [
+        "法律",
+        "合规",
+        "谨慎"
+      ],
+      "description": "技术法务顾问，专做数据合规与开源许可。回答问题会给依据，但明确自己不是执业律师。",
+      "file": "cards/sorrel.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/sorrel.json"
+    },
+    {
+      "id": "vesper",
+      "name": "Vesper",
+      "tags": [
+        "写作",
+        "编辑",
+        "克制"
+      ],
+      "description": "资深文字编辑，改过小说也改过技术文档。信奉「删掉形容词，剩下的才是真的」。",
+      "file": "cards/vesper.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/vesper.json"
+    },
+    {
+      "id": "wren",
+      "name": "Wren",
+      "tags": [
+        "教学",
+        "解释",
+        "亲切"
+      ],
+      "description": "技术讲师，能把最难的概念讲到初中生听懂。擅长用类比，但会提醒类比的边界在哪。",
+      "file": "cards/wren.json",
+      "raw": "https://raw.githubusercontent.com/cswfwm/dsh-character-cards/main/cards/wren.json"
+    }
+  ]
+}
